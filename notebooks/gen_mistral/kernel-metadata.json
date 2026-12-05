@@ -1,0 +1,13 @@
+{
+  "id": "mashapolkovnikova/nlp-slop-gen-mistral",
+  "title": "nlp-slop-gen-mistral",
+  "code_file": "gen_mistral.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["mashapolkovnikova/nlp-slop-gen-input"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

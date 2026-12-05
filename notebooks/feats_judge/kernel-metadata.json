@@ -1,0 +1,13 @@
+{
+  "id": "mashapolkovnikova/nlp-slop-feats-judge",
+  "title": "nlp-slop-feats-judge",
+  "code_file": "feats_judge.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["mashapolkovnikova/nlp-slop-code", "mashapolkovnikova/nlp-slop-texts"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "mashapolkovnikova/nlp-slop-vllm-test2",
+  "title": "nlp-slop-vllm-test2",
+  "code_file": "vllm_test.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

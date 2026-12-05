@@ -1,0 +1,13 @@
+{
+  "id": "mashapolkovnikova/nlp-slop-lm-feats",
+  "title": "nlp-slop-lm-feats",
+  "code_file": "lm_feats.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["mashapolkovnikova/nlp-slop-code"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

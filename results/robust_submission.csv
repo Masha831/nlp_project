@@ -1,0 +1,16 @@
+method,test,n,flag_rate_source,flag_rate_modified,mean_score_source,mean_score_modified,roc_auc_vs_human,n_llm,roc_auc,tpr_at_fpr_1pct,f1,fpr,tpr
+score,paraphrase_corpus_test,173.0,0.9306,0.9769,5.429,5.83,0.9545,,,,,,
+score,human_edit_corpus_test,166.0,0.4277,0.6867,0.018,1.985,,,,,,,
+score,nonweb_forum_ru,340.0,,,,,,140.0,0.9231,0.55,0.7738,0.33,0.9286
+score,nonweb_qa_code_en,365.0,,,,,,165.0,0.8816,0.4848,0.7427,0.14,0.6909
+score,nonweb_science_en,367.0,,,,,,167.0,0.7707,0.0958,0.7083,0.405,0.8144
+score,hc3_finance,200.0,,,,,,100.0,0.9805,0.9,0.9394,0.05,0.93
+score,hc3_medicine,200.0,,,,,,100.0,0.9992,0.97,0.98,0.02,0.98
+score,hc3_open_qa,200.0,,,,,,100.0,0.9747,0.81,0.8984,0.03,0.84
+score,hc3_reddit_eli5,200.0,,,,,,100.0,0.9768,0.7,0.9278,0.04,0.9
+score,hc3_wiki_csai,200.0,,,,,,100.0,0.2557,0.0,0.1455,0.53,0.12
+score,hc3_all,1000.0,,,,,,500.0,0.8705,0.276,0.7987,0.134,0.754
+score,short_corpus_test,555.0,,,,,,349.0,0.8382,0.2407,0.8094,0.3981,0.8395
+score,long_corpus_test,1055.0,,,,,,456.0,0.9937,0.8728,0.7838,0.4174,0.9978
+score,short_public,0.0,,,,,,0.0,,,,,
+score,long_public,0.0,,,,,,0.0,,,,,

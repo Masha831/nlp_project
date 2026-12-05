@@ -1,0 +1,63 @@
+holdout,method,n_llm,roc_auc,tpr_at_fpr_1pct
+GigaChat-2,tfidf,147,0.9822,0.8095
+GigaChat-2,handcrafted,147,0.9702,0.6463
+GigaChat-2,lm_features,147,0.8987,0.3741
+GigaChat-2,features_all,147,0.9866,0.7687
+GigaChat-2,tfidf (seen),147,0.9878,0.8503
+GigaChat-2,handcrafted (seen),147,0.9802,0.7143
+GigaChat-2,lm_features (seen),147,0.9104,0.4354
+GigaChat-2,features_all (seen),147,0.989,0.8231
+GigaChat-2-Max,tfidf,125,0.9834,0.776
+GigaChat-2-Max,handcrafted,125,0.9808,0.688
+GigaChat-2-Max,lm_features,125,0.8901,0.488
+GigaChat-2-Max,features_all,125,0.9873,0.728
+GigaChat-2-Max,tfidf (seen),125,0.9848,0.816
+GigaChat-2-Max,handcrafted (seen),125,0.9875,0.824
+GigaChat-2-Max,lm_features (seen),125,0.9206,0.568
+GigaChat-2-Max,features_all (seen),125,0.9904,0.808
+Ministral-8B-Instruct-2410,tfidf,77,0.9354,0.5714
+Ministral-8B-Instruct-2410,handcrafted,77,0.943,0.5974
+Ministral-8B-Instruct-2410,lm_features,77,0.919,0.5065
+Ministral-8B-Instruct-2410,features_all,77,0.968,0.7662
+Ministral-8B-Instruct-2410,tfidf (seen),77,0.9439,0.6623
+Ministral-8B-Instruct-2410,handcrafted (seen),77,0.9466,0.6494
+Ministral-8B-Instruct-2410,lm_features (seen),77,0.9258,0.5195
+Ministral-8B-Instruct-2410,features_all (seen),77,0.9674,0.8312
+Phi-4-mini-instruct,tfidf,142,0.9767,0.8451
+Phi-4-mini-instruct,handcrafted,142,0.9735,0.7254
+Phi-4-mini-instruct,lm_features,142,0.9169,0.4085
+Phi-4-mini-instruct,features_all,142,0.9847,0.8239
+Phi-4-mini-instruct,tfidf (seen),142,0.9801,0.8451
+Phi-4-mini-instruct,handcrafted (seen),142,0.9858,0.8169
+Phi-4-mini-instruct,lm_features (seen),142,0.9478,0.5915
+Phi-4-mini-instruct,features_all (seen),142,0.9933,0.8662
+Qwen2.5-7B-Instruct,tfidf,150,0.9295,0.5867
+Qwen2.5-7B-Instruct,handcrafted,150,0.9309,0.62
+Qwen2.5-7B-Instruct,lm_features,150,0.8795,0.4667
+Qwen2.5-7B-Instruct,features_all,150,0.9601,0.72
+Qwen2.5-7B-Instruct,tfidf (seen),150,0.9426,0.66
+Qwen2.5-7B-Instruct,handcrafted (seen),150,0.9363,0.6533
+Qwen2.5-7B-Instruct,lm_features (seen),150,0.8918,0.52
+Qwen2.5-7B-Instruct,features_all (seen),150,0.9645,0.74
+YandexGPT-5-Lite-8B-instruct,tfidf,164,0.9448,0.6402
+YandexGPT-5-Lite-8B-instruct,handcrafted,164,0.9223,0.5793
+YandexGPT-5-Lite-8B-instruct,lm_features,164,0.882,0.4207
+YandexGPT-5-Lite-8B-instruct,features_all,164,0.9555,0.6768
+YandexGPT-5-Lite-8B-instruct,tfidf (seen),164,0.9614,0.6829
+YandexGPT-5-Lite-8B-instruct,handcrafted (seen),164,0.9433,0.6402
+YandexGPT-5-Lite-8B-instruct,lm_features (seen),164,0.89,0.439
+YandexGPT-5-Lite-8B-instruct,features_all (seen),164,0.9692,0.7073
+GigaChat (оба),tfidf,272,0.9735,0.7463
+GigaChat (оба),handcrafted,272,0.9651,0.5809
+GigaChat (оба),lm_features,272,0.8857,0.386
+GigaChat (оба),features_all,272,0.9787,0.6728
+GigaChat (оба),tfidf (seen),272,0.9865,0.8346
+GigaChat (оба),handcrafted (seen),272,0.9835,0.7647
+GigaChat (оба),lm_features (seen),272,0.9151,0.4963
+GigaChat (оба),features_all (seen),272,0.9896,0.8162
+GigaChat-2-Max,mdeberta,125,0.9879,0.784
+GigaChat-2,mdeberta,147,0.9929,0.8707
+Ministral-8B-Instruct-2410,mdeberta,77,0.9633,0.6883
+Phi-4-mini-instruct,mdeberta,142,0.9835,0.669
+Qwen2.5-7B-Instruct,mdeberta,150,0.9797,0.78
+YandexGPT-5-Lite-8B-instruct,mdeberta,164,0.9867,0.7744

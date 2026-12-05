@@ -1,0 +1,339 @@
+[
+ {
+  "holdout": "GigaChat-2",
+  "method": "tfidf",
+  "n_llm": 147,
+  "roc_auc": 0.9822,
+  "tpr_at_fpr_1pct": 0.8095
+ },
+ {
+  "holdout": "GigaChat-2",
+  "method": "handcrafted",
+  "n_llm": 147,
+  "roc_auc": 0.9702,
+  "tpr_at_fpr_1pct": 0.6463
+ },
+ {
+  "holdout": "GigaChat-2",
+  "method": "lm_features",
+  "n_llm": 147,
+  "roc_auc": 0.8987,
+  "tpr_at_fpr_1pct": 0.3741
+ },
+ {
+  "holdout": "GigaChat-2",
+  "method": "features_all",
+  "n_llm": 147,
+  "roc_auc": 0.9866,
+  "tpr_at_fpr_1pct": 0.7687
+ },
+ {
+  "holdout": "GigaChat-2",
+  "method": "tfidf (seen)",
+  "n_llm": 147,
+  "roc_auc": 0.9878,
+  "tpr_at_fpr_1pct": 0.8503
+ },
+ {
+  "holdout": "GigaChat-2",
+  "method": "handcrafted (seen)",
+  "n_llm": 147,
+  "roc_auc": 0.9802,
+  "tpr_at_fpr_1pct": 0.7143
+ },
+ {
+  "holdout": "GigaChat-2",
+  "method": "lm_features (seen)",
+  "n_llm": 147,
+  "roc_auc": 0.9104,
+  "tpr_at_fpr_1pct": 0.4354
+ },
+ {
+  "holdout": "GigaChat-2",
+  "method": "features_all (seen)",
+  "n_llm": 147,
+  "roc_auc": 0.989,
+  "tpr_at_fpr_1pct": 0.8231
+ },
+ {
+  "holdout": "GigaChat-2-Max",
+  "method": "tfidf",
+  "n_llm": 125,
+  "roc_auc": 0.9834,
+  "tpr_at_fpr_1pct": 0.776
+ },
+ {
+  "holdout": "GigaChat-2-Max",
+  "method": "handcrafted",
+  "n_llm": 125,
+  "roc_auc": 0.9808,
+  "tpr_at_fpr_1pct": 0.688
+ },
+ {
+  "holdout": "GigaChat-2-Max",
+  "method": "lm_features",
+  "n_llm": 125,
+  "roc_auc": 0.8901,
+  "tpr_at_fpr_1pct": 0.488
+ },
+ {
+  "holdout": "GigaChat-2-Max",
+  "method": "features_all",
+  "n_llm": 125,
+  "roc_auc": 0.9873,
+  "tpr_at_fpr_1pct": 0.728
+ },
+ {
+  "holdout": "GigaChat-2-Max",
+  "method": "tfidf (seen)",
+  "n_llm": 125,
+  "roc_auc": 0.9848,
+  "tpr_at_fpr_1pct": 0.816
+ },
+ {
+  "holdout": "GigaChat-2-Max",
+  "method": "handcrafted (seen)",
+  "n_llm": 125,
+  "roc_auc": 0.9875,
+  "tpr_at_fpr_1pct": 0.824
+ },
+ {
+  "holdout": "GigaChat-2-Max",
+  "method": "lm_features (seen)",
+  "n_llm": 125,
+  "roc_auc": 0.9206,
+  "tpr_at_fpr_1pct": 0.568
+ },
+ {
+  "holdout": "GigaChat-2-Max",
+  "method": "features_all (seen)",
+  "n_llm": 125,
+  "roc_auc": 0.9904,
+  "tpr_at_fpr_1pct": 0.808
+ },
+ {
+  "holdout": "Ministral-8B-Instruct-2410",
+  "method": "tfidf",
+  "n_llm": 77,
+  "roc_auc": 0.9354,
+  "tpr_at_fpr_1pct": 0.5714
+ },
+ {
+  "holdout": "Ministral-8B-Instruct-2410",
+  "method": "handcrafted",
+  "n_llm": 77,
+  "roc_auc": 0.943,
+  "tpr_at_fpr_1pct": 0.5974
+ },
+ {
+  "holdout": "Ministral-8B-Instruct-2410",
+  "method": "lm_features",
+  "n_llm": 77,
+  "roc_auc": 0.919,
+  "tpr_at_fpr_1pct": 0.5065
+ },
+ {
+  "holdout": "Ministral-8B-Instruct-2410",
+  "method": "features_all",
+  "n_llm": 77,
+  "roc_auc": 0.968,
+  "tpr_at_fpr_1pct": 0.7662
+ },
+ {
+  "holdout": "Ministral-8B-Instruct-2410",
+  "method": "tfidf (seen)",
+  "n_llm": 77,
+  "roc_auc": 0.9439,
+  "tpr_at_fpr_1pct": 0.6623
+ },
+ {
+  "holdout": "Ministral-8B-Instruct-2410",
+  "method": "handcrafted (seen)",
+  "n_llm": 77,
+  "roc_auc": 0.9466,
+  "tpr_at_fpr_1pct": 0.6494
+ },
+ {
+  "holdout": "Ministral-8B-Instruct-2410",
+  "method": "lm_features (seen)",
+  "n_llm": 77,
+  "roc_auc": 0.9258,
+  "tpr_at_fpr_1pct": 0.5195
+ },
+ {
+  "holdout": "Ministral-8B-Instruct-2410",
+  "method": "features_all (seen)",
+  "n_llm": 77,
+  "roc_auc": 0.9674,
+  "tpr_at_fpr_1pct": 0.8312
+ },
+ {
+  "holdout": "Phi-4-mini-instruct",
+  "method": "tfidf",
+  "n_llm": 142,
+  "roc_auc": 0.9767,
+  "tpr_at_fpr_1pct": 0.8451
+ },
+ {
+  "holdout": "Phi-4-mini-instruct",
+  "method": "handcrafted",
+  "n_llm": 142,
+  "roc_auc": 0.9735,
+  "tpr_at_fpr_1pct": 0.7254
+ },
+ {
+  "holdout": "Phi-4-mini-instruct",
+  "method": "lm_features",
+  "n_llm": 142,
+  "roc_auc": 0.9169,
+  "tpr_at_fpr_1pct": 0.4085
+ },
+ {
+  "holdout": "Phi-4-mini-instruct",
+  "method": "features_all",
+  "n_llm": 142,
+  "roc_auc": 0.9847,
+  "tpr_at_fpr_1pct": 0.8239
+ },
+ {
+  "holdout": "Phi-4-mini-instruct",
+  "method": "tfidf (seen)",
+  "n_llm": 142,
+  "roc_auc": 0.9801,
+  "tpr_at_fpr_1pct": 0.8451
+ },
+ {
+  "holdout": "Phi-4-mini-instruct",
+  "method": "handcrafted (seen)",
+  "n_llm": 142,
+  "roc_auc": 0.9858,
+  "tpr_at_fpr_1pct": 0.8169
+ },
+ {
+  "holdout": "Phi-4-mini-instruct",
+  "method": "lm_features (seen)",
+  "n_llm": 142,
+  "roc_auc": 0.9478,
+  "tpr_at_fpr_1pct": 0.5915
+ },
+ {
+  "holdout": "Phi-4-mini-instruct",
+  "method": "features_all (seen)",
+  "n_llm": 142,
+  "roc_auc": 0.9933,
+  "tpr_at_fpr_1pct": 0.8662
+ },
+ {
+  "holdout": "Qwen2.5-7B-Instruct",
+  "method": "tfidf",
+  "n_llm": 150,
+  "roc_auc": 0.9295,
+  "tpr_at_fpr_1pct": 0.5867
+ },
+ {
+  "holdout": "Qwen2.5-7B-Instruct",
+  "method": "handcrafted",
+  "n_llm": 150,
+  "roc_auc": 0.9309,
+  "tpr_at_fpr_1pct": 0.62
+ },
+ {
+  "holdout": "Qwen2.5-7B-Instruct",
+  "method": "lm_features",
+  "n_llm": 150,
+  "roc_auc": 0.8795,
+  "tpr_at_fpr_1pct": 0.4667
+ },
+ {
+  "holdout": "Qwen2.5-7B-Instruct",
+  "method": "features_all",
+  "n_llm": 150,
+  "roc_auc": 0.9601,
+  "tpr_at_fpr_1pct": 0.72
+ },
+ {
+  "holdout": "Qwen2.5-7B-Instruct",
+  "method": "tfidf (seen)",
+  "n_llm": 150,
+  "roc_auc": 0.9426,
+  "tpr_at_fpr_1pct": 0.66
+ },
+ {
+  "holdout": "Qwen2.5-7B-Instruct",
+  "method": "handcrafted (seen)",
+  "n_llm": 150,
+  "roc_auc": 0.9363,
+  "tpr_at_fpr_1pct": 0.6533
+ },
+ {
+  "holdout": "Qwen2.5-7B-Instruct",
+  "method": "lm_features (seen)",
+  "n_llm": 150,
+  "roc_auc": 0.8918,
+  "tpr_at_fpr_1pct": 0.52
+ },
+ {
+  "holdout": "Qwen2.5-7B-Instruct",
+  "method": "features_all (seen)",
+  "n_llm": 150,
+  "roc_auc": 0.9645,
+  "tpr_at_fpr_1pct": 0.74
+ },
+ {
+  "holdout": "YandexGPT-5-Lite-8B-instruct",
+  "method": "tfidf",
+  "n_llm": 164,
+  "roc_auc": 0.9448,
+  "tpr_at_fpr_1pct": 0.6402
+ },
+ {
+  "holdout": "YandexGPT-5-Lite-8B-instruct",
+  "method": "handcrafted",
+  "n_llm": 164,
+  "roc_auc": 0.9223,
+  "tpr_at_fpr_1pct": 0.5793
+ },
+ {
+  "holdout": "YandexGPT-5-Lite-8B-instruct",
+  "method": "lm_features",
+  "n_llm": 164,
+  "roc_auc": 0.882,
+  "tpr_at_fpr_1pct": 0.4207
+ },
+ {
+  "holdout": "YandexGPT-5-Lite-8B-instruct",
+  "method": "features_all",
+  "n_llm": 164,
+  "roc_auc": 0.9555,
+  "tpr_at_fpr_1pct": 0.6768
+ },
+ {
+  "holdout": "YandexGPT-5-Lite-8B-instruct",
+  "method": "tfidf (seen)",
+  "n_llm": 164,
+  "roc_auc": 0.9614,
+  "tpr_at_fpr_1pct": 0.6829
+ },
+ {
+  "holdout": "YandexGPT-5-Lite-8B-instruct",
+  "method": "handcrafted (seen)",
+  "n_llm": 164,
+  "roc_auc": 0.9433,
+  "tpr_at_fpr_1pct": 0.6402
+ },
+ {
+  "holdout": "YandexGPT-5-Lite-8B-instruct",
+  "method": "lm_features (seen)",
+  "n_llm": 164,
+  "roc_auc": 0.89,
+  "tpr_at_fpr_1pct": 0.439
+ },
+ {
+  "holdout": "YandexGPT-5-Lite-8B-instruct",
+  "method": "features_all (seen)",
+  "n_llm": 164,
+  "roc_auc": 0.9692,
+  "tpr_at_fpr_1pct": 0.7073
+ },
+ {
+  "holdout": 

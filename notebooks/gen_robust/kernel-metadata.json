@@ -1,0 +1,13 @@
+{
+  "id": "mashapolkovnikova/nlp-slop-gen-robust",
+  "title": "nlp-slop-gen-robust",
+  "code_file": "gen_robust.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["mashapolkovnikova/nlp-slop-gen-input"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

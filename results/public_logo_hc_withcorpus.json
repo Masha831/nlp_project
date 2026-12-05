@@ -1,0 +1,33 @@
+{
+ "DeepSeek-V4-Flash-0731": {
+  "n_llm": 274,
+  "roc_auc": 0.9336,
+  "tpr_at_fpr_1pct": 0.4599
+ },
+ "Qwen3.5-122B-A10B-FP8-fix": {
+  "n_llm": 224,
+  "roc_auc": 0.9147,
+  "tpr_at_fpr_1pct": 0.3616
+ },
+ "Llama-3.1-70B-Instruct": {
+  "n_llm": 150,
+  "roc_auc": 0.9812,
+  "tpr_at_fpr_1pct": 0.72
+ },
+ "Qwen2-72B-Instruct": {
+  "n_llm": 199,
+  "roc_auc": 0.9657,
+  "tpr_at_fpr_1pct": 0.7035
+ },
+ "Mistral-7B-Instruct-v0.3": {
+  "n_llm": 122,
+  "roc_auc": 0.9766,
+  "tpr_at_fpr_1pct": 0.7377
+ },
+ "Llama-2-7b-chat-hf": {
+  "n_llm": 24,
+  "roc_auc": 0.9987,
+  "tpr_at_fpr_1pct": 0.9583
+ },
+ "mean_tpr_at_fpr_1pct": 0.6568
+}

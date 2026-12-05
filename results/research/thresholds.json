@@ -1,0 +1,13 @@
+{
+ "tfidf": -0.056017174847448385,
+ "handcrafted": -0.2334317611044001,
+ "binoculars_zeroshot": -1.297100373506546,
+ "fastdetect_zeroshot": -6.457803912162781,
+ "ppl_zeroshot": -4.894423007965088,
+ "lm_features": -0.47828712387771183,
+ "features_all": -0.7802913650466022,
+ "e5_frozen": -0.24529318988323096,
+ "mdeberta": 6.83984375,
+ "llm_judge": -99.0,
+ "stack": 0.0
+}

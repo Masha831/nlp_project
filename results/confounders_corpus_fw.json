@@ -1,0 +1,90 @@
+{
+ "n": 10616,
+ "llm_share": 0.5,
+ "length": {
+  "roc_auc": 0.7783,
+  "pr_auc": 0.771
+ },
+ "markup": {
+  "roc_auc": 0.8406,
+  "pr_auc": 0.8515
+ },
+ "lang": {
+  "roc_auc": 0.4999,
+  "pr_auc": 0.4999
+ },
+ "char_stats": {
+  "roc_auc": 0.7446,
+  "pr_auc": 0.7697
+ },
+ "all_meta": {
+  "roc_auc": 0.9235,
+  "pr_auc": 0.9285
+ },
+ "means": {
+  "log_len": {
+   "human": 7.6313,
+   "llm": 7.0633
+  },
+  "log_words": {
+   "human": 5.7539,
+   "llm": 5.0978
+  },
+  "n_lines_log": {
+   "human": 2.418,
+   "llm": 1.708
+  },
+  "empty_line_frac": {
+   "human": 0.0031,
+   "llm": 0.0057
+  },
+  "md_header_frac": {
+   "human": 0.0003,
+   "llm": 0.0001
+  },
+  "list_frac": {
+   "human": 0.0733,
+   "llm": 0.0757
+  },
+  "bold_per_1k": {
+   "human": 0.0061,
+   "llm": 0.021
+  },
+  "table_frac": {
+   "human": 0.0144,
+   "llm": 0.0021
+  },
+  "link_per_1k": {
+   "human": 0.0313,
+   "llm": 0.0245
+  },
+  "digit_frac": {
+   "human": 0.0111,
+   "llm": 0.0057
+  },
+  "upper_frac": {
+   "human": 0.0342,
+   "llm": 0.0228
+  },
+  "punct_frac": {
+   "human": 0.0315,
+   "llm": 0.0267
+  },
+  "mean_line_len": {
+   "human": 310.5111,
+   "llm": 392.2055
+  },
+  "lang_en": {
+   "human": 0.5143,
+   "llm": 0.5153
+  },
+  "lang_ru": {
+   "human": 0.4857,
+   "llm": 0.4846
+  },
+  "lang_other": {
+   "human": 0.0,
+   "llm": 0.0002
+  }
+ }
+}

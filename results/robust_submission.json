@@ -1,0 +1,126 @@
+{
+ "score": {
+  "paraphrase_corpus_test": {
+   "n": 173,
+   "flag_rate_source": 0.9306,
+   "flag_rate_modified": 0.9769,
+   "mean_score_source": 5.429,
+   "mean_score_modified": 5.83,
+   "roc_auc_vs_human": 0.9545
+  },
+  "human_edit_corpus_test": {
+   "n": 166,
+   "flag_rate_source": 0.4277,
+   "flag_rate_modified": 0.6867,
+   "mean_score_source": 0.018,
+   "mean_score_modified": 1.985
+  },
+  "nonweb_forum_ru": {
+   "n": 340.0,
+   "n_llm": 140.0,
+   "roc_auc": 0.9231,
+   "tpr_at_fpr_1pct": 0.55,
+   "f1": 0.7738,
+   "fpr": 0.33,
+   "tpr": 0.9286
+  },
+  "nonweb_qa_code_en": {
+   "n": 365.0,
+   "n_llm": 165.0,
+   "roc_auc": 0.8816,
+   "tpr_at_fpr_1pct": 0.4848,
+   "f1": 0.7427,
+   "fpr": 0.14,
+   "tpr": 0.6909
+  },
+  "nonweb_science_en": {
+   "n": 367.0,
+   "n_llm": 167.0,
+   "roc_auc": 0.7707,
+   "tpr_at_fpr_1pct": 0.0958,
+   "f1": 0.7083,
+   "fpr": 0.405,
+   "tpr": 0.8144
+  },
+  "hc3_finance": {
+   "n": 200.0,
+   "n_llm": 100.0,
+   "roc_auc": 0.9805,
+   "tpr_at_fpr_1pct": 0.9,
+   "f1": 0.9394,
+   "fpr": 0.05,
+   "tpr": 0.93
+  },
+  "hc3_medicine": {
+   "n": 200.0,
+   "n_llm": 100.0,
+   "roc_auc": 0.9992,
+   "tpr_at_fpr_1pct": 0.97,
+   "f1": 0.98,
+   "fpr": 0.02,
+   "tpr": 0.98
+  },
+  "hc3_open_qa": {
+   "n": 200.0,
+   "n_llm": 100.0,
+   "roc_auc": 0.9747,
+   "tpr_at_fpr_1pct": 0.81,
+   "f1": 0.8984,
+   "fpr": 0.03,
+   "tpr": 0.84
+  },
+  "hc3_reddit_eli5": {
+   "n": 200.0,
+   "n_llm": 100.0,
+   "roc_auc": 0.9768,
+   "tpr_at_fpr_1pct": 0.7,
+   "f1": 0.9278,
+   "fpr": 0.04,
+   "tpr": 0.9
+  },
+  "hc3_wiki_csai": {
+   "n": 200.0,
+   "n_llm": 100.0,
+   "roc_auc": 0.2557,
+   "tpr_at_fpr_1pct": 0.0,
+   "f1": 0.1455,
+   "fpr": 0.53,
+   "tpr": 0.12
+  },
+  "hc3_all": {
+   "n": 1000.0,
+   "n_llm": 500.0,
+   "roc_auc": 0.8705,
+   "tpr_at_fpr_1pct": 0.276,
+   "f1": 0.7987,
+   "fpr": 0.134,
+   "tpr": 0.754
+  },
+  "short_corpus_test": {
+   "n": 555.0,
+   "n_llm": 349.0,
+   "roc_auc": 0.8382,
+   "tpr_at_fpr_1pct": 0.2407,
+   "f1": 0.8094,
+   "fpr": 0.3981,
+   "tpr": 0.8395
+  },
+  "long_corpus_test": {
+   "n": 1055.0,
+   "n_llm": 456.0,
+   "roc_auc": 0.9937,
+   "tpr_at_fpr_1pct": 0.8728,
+   "f1": 0.7838,
+   "fpr": 0.4174,
+   "tpr": 0.9978
+  },
+  "short_public": {
+   "n": 0.0,
+   "n_llm": 0.0
+  },
+  "long_public": {
+   "n": 0.0,
+   "n_llm": 0.0
+  }
+ }
+}

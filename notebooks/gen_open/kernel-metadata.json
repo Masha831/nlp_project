@@ -1,0 +1,13 @@
+{
+  "id": "mashapolkovnikova/nlp-slop-gen-open2",
+  "title": "nlp-slop-gen-open2",
+  "code_file": "gen_open.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["mashapolkovnikova/nlp-slop-gen-input"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

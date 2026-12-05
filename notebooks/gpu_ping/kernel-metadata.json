@@ -1,0 +1,13 @@
+{
+  "id": "mashapolkovnikova/nlp-slop-gpu-ping",
+  "title": "nlp-slop-gpu-ping",
+  "code_file": "gpu_ping.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}
