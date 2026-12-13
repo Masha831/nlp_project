@@ -8,6 +8,9 @@
 Нужен Python 3.10+ (проверяли на 3.12 и 3.13). Для полной версии нужна видеокарта: на Kaggle 2xT4
 3000 документов размечаются за 14 минут, на одной A100 должно быть быстрее (обе LM тогда на одной карте,
 батч можно поднять в models/config.json). Без видеокарты есть облегчённая CPU-версия, см. ниже.
+Видеокарта: проверяли на Kaggle 2xT4 по 16 ГБ (две LM разнесены по картам). На одной карте от 16 ГБ тоже
+должно влезать: обе Qwen2.5-1.5B в fp16 занимают около 6 ГБ. Библиотеки CUDA ставятся вместе с torch
+из requirements.txt, отдельно нужен только драйвер NVIDIA. CPU-версия работала на ноутбуке с 12 ГБ ОЗУ.
 Результат детерминированный: повторный запуск даёт те же score и pred.
 
     git clone https://github.com/Masha831/nlp_project.git
@@ -63,7 +66,7 @@ F1 0.881; 3000 документов около минуты на ноутбук�
 7. Финальная модель:
    `python src/cv_tfidf.py` (oof TF-IDF), `python src/train_tfidf_full.py` (models/tfidf.pkl),
    энкодер в notebooks/encoder (фолды для oof и полная модель models/encoder),
-   `cd src && python stack.py --features ../results/feat_handcrafted_public.parquet tfidf=../results/oof_tfidf_public.csv lm=../results/lmfeat_public.parquet encoder=../results/oof_encoder_all_public.csv --out ../results/oof_stack_final.csv --save_model ../models/stack.pkl`.
+   `cd src && python stack.py --public ../data/task/public.parquet --features ../results/feat_handcrafted_public.parquet tfidf=../results/oof_tfidf_public.csv lm=../results/lmfeat_public.parquet encoder=../results/oof_encoder_all_public.csv --out ../results/oof_stack_final.csv --save_model ../models/stack.pkl`.
    Таблица всех методов на public: `python src/public_table.py`.
    Проверка predict.py на GPU (время, детерминированность): notebooks/predict_test.
 8. Устойчивость: `python src/logo_corpus.py`, `python src/robustness.py ...`, `python src/public_logo.py ...`.
